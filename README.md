@@ -1,6 +1,19 @@
 # AI Injection KDP Studio
 
-Claude Code skills for researching, building, checking and listing Amazon KDP books: niche check, colouring books, illustrated and picture books, text books, covers and listings, and a critic pass.
+Claude Code skills for researching, building, checking and listing Amazon KDP books: niche check, colouring books, illustrated and picture books, text books, covers and listings, listing images, and a critic pass.
+
+## What it makes
+
+All from our own published books.
+
+| | | |
+|---|---|---|
+| ![Bug facts cover](assets/k-bugs-cover.jpg) | ![Bug facts interior](assets/k-bugs-int.jpg) | ![Big Book of Why interior](assets/k-whys-int.jpg) |
+| Front cover of a children's fact book (`kdp-text-book`). | An interior page from the same book (`kdp-text-book`). | A full-colour explainer page from our Big Book of Why (`kdp-text-book`). |
+| ![Halloween bold and easy wrap cover](assets/k-hbe-cover.jpg) | ![Halloween colouring page](assets/k-hbe-int.jpg) | ![Mystery mosaics wrap cover](assets/k-mos-cover.jpg) |
+| Wrap cover with spine sized to page count for a bold and easy colouring book (`kdp-coloring-book`). | A colouring page with its fact box (`kdp-coloring-book`). | Wrap cover for a colour-by-number mystery mosaic collection (`kdp-coloring-book`). |
+| ![Cursive workbook wrap cover](assets/k-dys-wrap.jpg) | ![Advent Doors cover](assets/k-24n-cover.jpg) | ![Advent Doors illustration](assets/k-24n-int.jpg) |
+| Wrap cover for a handwriting workbook, back-cover samples kept clear of the barcode zone (`kdp-text-book`, `kdp-cover-listing-check`). | Kindle cover for an illustrated Christmas story collection (`kdp-illustrated-books`). | A full-page illustration from the same book (`kdp-illustrated-books`). |
 
 These skills turn Claude Code into a careful KDP production assistant. They validate a niche with real Amazon data before any work starts, build print-ready interiors and wrap covers with scripts, check every file against KDP's rules (margins, barcode zone, keyword length, plain-text descriptions, brand names, health claims), and put fresh reviewers on everything before it reaches you.
 
@@ -21,6 +34,7 @@ You still do the KDP upload and the final clicks yourself. The skills prepare a 
 | `kdp-illustrated-books` | Picture story books, anthologies and comics: character consistency, outlined story text, comic lettering, trim + bleed interiors, spread-art conversion, fixed-layout Kindle EPUB. | Python 3 + Pillow, PyMuPDF; an image model: Google Flow (no Flow credits) or Higgsfield (paid) |
 | `kdp-text-book` | Non-fiction and fact/quiz books: niche to title to outline to grounded manuscript, HTML-to-PDF interior with warm design and workbook blocks, EPUB, wrap cover, mockup, listing, launch plan. Holds the margin preflight and barcode check every KDP book must pass. | Python 3 + PyMuPDF, pypdf, Pillow; Chrome or Chromium; Playwright (for the barcode check) |
 | `kdp-cover-listing-check` | Fails cover text unreadable on the Amazon phone app, overlapping back-cover samples, title + subtitle over 150 characters or with repeated words, keyword slots over 50 characters or repeating title words, brand names, health claims, the word "free", and descriptions that do not sell before Read More. | Python 3 + Pillow |
+| `amazon-listing-pack` | Four listing images for a product or book: hero on pure white, lifestyle shot, feature infographic with callouts, macro detail. | Higgsfield (paid) or Google Flow image models |
 | `kdp-critic-pass` | Spawns a panel of fresh subagents (KDP reviewer, buyer, cold scroller, skeptic) to attack titles, covers, listings and print files before they reach you. Gate 5 fact-checks every fact and re-solves every puzzle. | Claude Code subagents |
 
 ## Install
@@ -73,6 +87,7 @@ The skills ask you to confirm the prompt and cost before any paid generation.
 
 ## Credits
 
+- `amazon-listing-pack` is adapted from a recipe in [SamurAIGPT/Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) (MIT); the licence is kept in the skill folder.
 - Niche and keyword data come from [kdp-scout](https://github.com/rxpelle/kdp-scout) by rxpelle (MIT licence). It is a separate install and is not included here.
 
 ## Licence
