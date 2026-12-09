@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+.env
+*.log
+*.bak*
+*.mp4
+*.mov
+*.wav
+*.mp3
