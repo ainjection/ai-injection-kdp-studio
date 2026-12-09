@@ -57,6 +57,12 @@ Copy-Item -Recurse -Force ai-injection-kdp-studio\skills\* "$HOME\.claude\skills
 
 Install all of them together: the book skills call `kdp-niche-check`, `kdp-cover-listing-check`, `kdp-critic-pass`, and the `kdp-text-book` preflight scripts.
 
+## Tools used
+
+Several skills here generate images and video through Higgsfield. [Get Higgsfield here](https://higgsfield.ai?fpr=robert-284fc7). New accounts through this link can get a discount.
+
+Affiliate disclosure: this is an affiliate link. We may earn a commission if you sign up, at no extra cost to you.
+
 ## Requirements
 
 **Tools**
